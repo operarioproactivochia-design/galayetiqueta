@@ -1,0 +1,95 @@
+/* style.css - diseño galayetiqueta
+   Archivo principal de estilos del proyecto
+*/
+
+/* Reset básico y definición de tipografía global */
+* { 
+  box-sizing: border-box; /* Incluye borde y padding en el tamaño total */
+  margin: 0;             /* Elimina márgenes por defecto */
+  padding: 0;            /* Elimina relleno por defecto */
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; /* Tipografía moderna */
+}
+
+/* Variables de colores para fácil uso y mantenimiento */
+:root{
+  --bg: #0f172a; /* fondo oscuro principal */
+  --card: #0b1220; /* fondo de tarjetas */
+  --muted: #94a3b8; /* texto gris suave */
+  --accent: #7c3aed; /* color morado principal */
+  --accent-2: #06b6d4; /* color cian para degradados */
+  --surface: #0b1220; /* superficie visual oscura */
+  --glass: rgba(255,255,255,0.03); /* efecto glass suave */
+}
+
+/* Estilo base del cuerpo */
+body {
+  background: linear-gradient(180deg, #071124 0%, #0b1220 100%); /* degradado azul oscuro */
+  color: #e6eef8; /* texto claro */
+  min-height: 100vh; /* altura mínima de la pantalla */
+  display: flex; /* permite centrar el contenido */
+  align-items: center; /* centra verticalmente */
+  justify-content: center; /* centra horizontalmente */
+  padding: 24px; /* espacio interno */
+}
+
+/* Contenedor principal donde está el contenido */
+.container {
+  width: 100%;
+  max-width: 900px; /* ancho máximo */
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); /* fondo sutil */
+  border-radius: 16px; /* bordes redondeados */
+  padding: 32px; /* espacio interno */
+  box-shadow: 0 10px 30px rgba(2,6,23,0.7); /* sombra profunda */
+}
+
+/* Sección hero (cabecera visual destacada) */
+.hero { 
+  text-align: center; /* centra el texto */
+  padding: 28px; /* espacio interno */
+}
+
+.hero h1 { 
+  font-size: 28px; /* tamaño del título */
+  margin-bottom: 8px; /* espacio debajo */
+  letter-spacing: -0.5px; /* ajuste de espaciado de letras */
+}
+
+.hero p { 
+  color: var(--muted); /* texto en tono gris suave */
+  margin-bottom: 20px; /* separación */
+}
+
+/* Contenedor que agrupa los botones */
+.actions { 
+  display:flex; /* coloca botones en línea */
+  gap:12px; /* espacio entre botones */
+  justify-content:center; /* los centra */
+  flex-wrap:wrap; /* permite que bajen si no caben */
+}
+
+/* Estilos base del botón */
+.btn {
+  display:inline-block; /* permite márgenes y paddings correctos */
+  padding: 12px 18px; /* tamaño del botón */
+  border-radius: 12px; /* bordes redondeados */
+  text-decoration: none; /* quita subrayado */
+  color: #0b1220; /* texto oscuro */
+  background: linear-gradient(90deg, rgba(255,255,255,0.9), rgba(255,255,255,0.85)); /* fondo claro degradado */
+  font-weight: 600; /* texto más grueso */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4); /* sombra suave */
+}
+
+/* Botón destacado (morado → cian) */
+.btn.primary {
+  color: white; /* texto blanco */
+  background: linear-gradient(90deg, var(--accent), var(--accent-2)); /* degradado morado/cian */
+  box-shadow: 0 8px 24px rgba(124,58,237,0.25); /* sombra morada */
+}
+
+/* Pie de página */
+.footer { 
+  margin-top: 18px; /* distancia del contenido */
+  text-align:center; /* centrado */
+  color:var(--muted); /* color gris suave */
+  font-size:13px; /* tamaño pequeño */
+}
